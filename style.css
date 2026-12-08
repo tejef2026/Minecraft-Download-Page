@@ -1,0 +1,267 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  --green: #62c554;
+  --green-dark: #398c35;
+  --bg: #0d1117;
+  --panel: #171e27;
+  --muted: #aab4c0;
+  --text: #f5f7fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px 18px;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(
+      circle at 15% 10%,
+      rgba(72, 155, 64, .18),
+      transparent 30rem
+    ),
+    var(--bg);
+  color: var(--text);
+  font-family: Inter, Arial, sans-serif;
+}
+
+.page {
+  width: min(100%, 760px);
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: .08em;
+}
+
+.brand small {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: .2em;
+}
+
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background: var(--green);
+  color: #10200e;
+  font-size: 23px;
+  font-weight: 900;
+  box-shadow: inset 0 -4px rgba(0,0,0,.15);
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #c6d4c3;
+  font-size: 12px;
+}
+
+.status i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 12px rgba(98,197,84,.7);
+}
+
+.hero {
+  overflow: hidden;
+  border: 1px solid #293440;
+  border-radius: 22px;
+  background: var(--panel);
+  box-shadow: 0 24px 70px rgba(0,0,0,.32);
+}
+
+.hero-image {
+  min-height: 245px;
+  display: flex;
+  align-items: end;
+  padding: 22px;
+  background:
+    linear-gradient(
+      0deg,
+      rgba(8,14,10,.72),
+      transparent 65%
+    ),
+    url("https://images.unsplash.com/photo-1607513746994-51f730a44832?auto=format&fit=crop&w=1500&q=85")
+    center 48% / cover,
+    linear-gradient(135deg, #285c36, #91b95b);
+}
+
+.image-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .16em;
+  color: white;
+}
+
+.content {
+  padding: 30px clamp(20px, 6vw, 48px) 34px;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(36px, 7vw, 54px);
+  letter-spacing: -.06em;
+}
+
+.intro {
+  max-width: 500px;
+  margin: 12px 0 26px;
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.details div {
+  padding: 14px;
+  border: 1px solid #2b3743;
+  border-radius: 12px;
+  background: #111820;
+}
+
+.details span,
+.details strong {
+  display: block;
+}
+
+.details span {
+  margin-bottom: 7px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.details strong {
+  font-size: 13px;
+}
+
+.download-button {
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border-radius: 12px;
+  background: var(--green);
+  color: #10200e;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: .04em;
+  transition:
+    transform .2s,
+    background .2s,
+    box-shadow .2s;
+  box-shadow: 0 8px 24px rgba(72, 180, 62, .18);
+}
+
+.download-button:hover {
+  transform: translateY(-2px);
+  background: #78d66b;
+  box-shadow: 0 12px 28px rgba(72, 180, 62, .25);
+}
+
+.download-button span {
+  font-size: 22px;
+}
+
+.file-note {
+  margin: 13px 0 0;
+  color: var(--muted);
+  text-align: center;
+  font-size: 11px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 17px;
+  color: #788492;
+  font-size: 10px;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+  }
+
+  .status {
+    font-size: 10px;
+  }
+
+  .hero-image {
+    min-height: 190px;
+  }
+
+  .content {
+    padding-top: 25px;
+  }
+
+  .details {
+    gap: 7px;
+  }
+
+  .details div {
+    padding: 11px 9px;
+  }
+
+  .details strong {
+    font-size: 12px;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}

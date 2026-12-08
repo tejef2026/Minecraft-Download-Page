@@ -1,0 +1,13 @@
+PÁGINA DE DOWNLOAD - MINECRAFT
+
+1. Extraia a pasta minecraft-download.
+2. Coloque o arquivo APK dentro da pasta downloads.
+3. Renomeie o APK para minecraft.apk (ou altere o nome em script.js).
+4. Abra index.html no navegador para testar.
+
+Para publicar na internet:
+- Envie a pasta inteira para um serviço de hospedagem estática.
+- Mantenha a pasta downloads junto do index.html.
+- O link do botão aponta para downloads/minecraft.apk.
+
+Atenção: use somente arquivos que você tenha direito de distribuir. O nome Minecraft e suas marcas pertencem aos respectivos titulares.
